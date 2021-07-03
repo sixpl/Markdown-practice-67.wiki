@@ -12,5 +12,7 @@ We are going to learn a few elements of Markdown.
 
 ## How to Upload an Image
 
+![200 Notes](https://github.com/sixpl/Markdown-practice-67/blob/main/2000%20Notes.jpg)
+
 
 
