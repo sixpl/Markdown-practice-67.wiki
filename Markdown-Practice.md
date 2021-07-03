@@ -1,3 +1,16 @@
+# Table of Content
+[Welcome to Markdown Practice Session](#Welcome-to-Markdown-Practice-Session)
+
+[How to Create a Table in Markdown](#How-to-Create-a-Table-in-Markdown)
+
+[How to Upload an Image](#How-to-Upload-an-Image)
+
+[A Link to My Course Page](#A-Link-to-My-Course-Page)
+
+
+
+
+
 # Welcome to Markdown Practice Session
 
 We are going to learn a few elements of Markdown.
