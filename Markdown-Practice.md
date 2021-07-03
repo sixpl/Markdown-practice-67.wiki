@@ -7,6 +7,8 @@
 
 [A Link to My Course Page](#A-Link-to-My-Course-Page)
 
+[Contact Us](#Contact-Us)
+
 
 
 
